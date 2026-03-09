@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Build Your Own PC</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+  <header class="app-header">
+    <div class="brand">
+      <a href="#/" class="logo">Build Your Own PC</a>
+    </div>
+    <div class="total">
+      <span>Total:</span>
+      <strong id="totalPrice">₹0</strong>
+      <button id="viewSummaryBtn" class="ghost">Summary</button>
+    </div>
+  </header>
+
+  <main id="app" class="app"></main>
+
+  <footer class="app-footer">
+    <span>PC Configurator • Demo • MithuleshWorks</span>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
